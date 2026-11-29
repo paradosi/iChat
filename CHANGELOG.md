@@ -1,5 +1,10 @@
 # iChat Changelog
 
+## [1.5.1](https://github.com/paradosi/iChat/tree/v1.5.1) (2026-11-29)
+
+### Fixed
+- Updating over an older install could leave WoW Forever loading the 1.4.13 file list instead of the current one. This version replaces the leftover file
+
 ## [1.5.0](https://github.com/paradosi/iChat/tree/v1.5.0) (2026-11-27)
 
 ### Added
